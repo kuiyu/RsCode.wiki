@@ -23,7 +23,7 @@
 
 `var service=ServiceHelper.GetService<ITest>();`
 
-`service.ff();`
+`service.ff();` //ITest中的自定义方法ff()
 
 ASP.NET Core Web 应用程序中使用
 
