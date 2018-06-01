@@ -9,7 +9,7 @@
 实例：
 假设你了ITest接口，并且Test实现了接口ITest
 
-控制台应用(.NET Core)中使用ServiceHelper
+**场景一：控制台应用(.NET Core)中使用ServiceHelper**
 
 1.引用RsCode
 
@@ -25,7 +25,7 @@
 
 `service.ff();` //ITest中的自定义方法ff()
 
-ASP.NET Core Web 应用程序中使用
+**场景二：ASP.NET Core Web 应用程序中使用**
 
 引用RsCode
 
