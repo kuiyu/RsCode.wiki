@@ -16,12 +16,15 @@
 2.注册服务
 
 `ServiceHelper.Register<ITest,Test>();`
+
 `ServiceHelper.Build();`
 
 3.使用接口提供的服务
 
 `var service=ServiceHelper.GetService<ITest>();`
+
 `service.ff();`
+
 ASP.NET Core Web 应用程序中使用
 
 引用RsCode
@@ -29,11 +32,17 @@ ASP.NET Core Web 应用程序中使用
 注册服务
 
 `public IServiceProvider ConfigureServices(IServiceCollection services)`
+
         `{ `
+
             `services.AddMvc();  `
+
             `ServiceHelper.Register<ITest,Test>();`
+
             `return services.Build();`
+
         `}`
+
 使用
 
 `ServiceHelper.GetService<IService>().ff();`
