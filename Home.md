@@ -2,7 +2,6 @@ Welcome to the RsCode wiki!
 
 RsCode is .net core platform rapid development framework
 
-文档地址：https://gitee.com/rswl/RsCode/wikis/Readme
 
 这是基于.net core 进行快速开发的框架，以简单实用，快速高效著称
 
