@@ -1,0 +1,19 @@
+1.在Webapi项目引用RsCode.AspNetCore后
+
+2.Startup中启用NSwag中间件
+
+public void Configure(IApplicationBuilder app, IHostingEnvironment env) {
+
+    //启用中间件为生成的 Swagger 规范和 Swagger UI 提供服务
+        app.UseSwaggerUi(typeof(Startup).GetTypeInfo().Assembly, settings =>
+        {
+            settings.GeneratorSettings.Title = "RsWebApi项目文档";
+            settings.GeneratorSettings.Description = "这是一份关于RsWebApi项目管理的文档";
+            settings.GeneratorSettings.Version = "1.0";  
+            settings.GeneratorSettings.DefaultPropertyNameHandling =
+                PropertyNameHandling.CamelCase;
+        });
+      
+        app.UseMvc();
+    }
+3.访问 http://项目地址:/swagger
