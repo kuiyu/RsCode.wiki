@@ -21,9 +21,9 @@
 
 3.使用接口提供的服务
 
-`var service=ServiceHelper.GetService<ITest>();`
+var service=ServiceHelper.GetService<ITest>();
 
-`service.ff();` //ITest中的自定义方法ff()
+service.ff(); //ITest中的自定义方法ff()
 
 **场景二：ASP.NET Core Web 应用程序中使用**
 
@@ -31,17 +31,17 @@
 
 注册服务
 
-`public IServiceProvider ConfigureServices(IServiceCollection services)`
+public IServiceProvider ConfigureServices(IServiceCollection services)
 
-        `{ `
+        { 
 
-            `services.AddMvc();  `
+            services.AddMvc();  
 
-            `ServiceHelper.Register<ITest,Test>();`
+            ServiceHelper.Register<ITest,Test>();
 
-            `return services.Build();`
+            return services.Build();`
 
-        `}`
+        }
 
 使用
 
