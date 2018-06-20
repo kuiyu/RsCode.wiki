@@ -1,8 +1,6 @@
-1.引用RsCode.dll
-
-2.using Rs.AutoMapper;
-
-3. 映射
+1. 引用RsCode.dll
+1. using Rs.AutoMapper
+1. 映射
 
 Class1 test;
 
