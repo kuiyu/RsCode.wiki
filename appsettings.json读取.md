@@ -12,7 +12,9 @@ appsettiongs.json
   },
 
 获取节点例子
+
 C#代码
+
 using Rs.Config;
 
  string Authority = AppSettings.Get("ApiResource:Authority");
