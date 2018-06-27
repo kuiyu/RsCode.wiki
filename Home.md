@@ -7,7 +7,7 @@ RsCode is .net core platform rapid development framework
 
 基本功能如下：
 
-Ioc
+[Ioc](https://github.com/kuiyu/RsCode/wiki/Ioc%E4%BD%BF%E7%94%A8)
 
 日志
 
