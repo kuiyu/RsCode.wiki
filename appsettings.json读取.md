@@ -14,9 +14,13 @@ appsettiongs.json
 获取节点例子
 C#代码
 using Rs.Config;
+
  string Authority = AppSettings.Get("ApiResource:Authority");
+
  string apiName = AppSettings.Get("ApiResource:ApiName");
+
  string RequireHttpsMetadata = AppSettings.Get("ApiResource:RequireHttpsMetadata");
+
 
 bool RqueireHttps=Convert.ToBoolean(RequireHttpsMetadata);
 
