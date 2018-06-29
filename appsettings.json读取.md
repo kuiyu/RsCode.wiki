@@ -1,6 +1,8 @@
+使用AppSettings.Get("父节点名称：子节点名称")来获取
+
 例
 appsettiongs.json
-
+````
   //API资源配置
 
   "ApiResource": {
@@ -17,11 +19,11 @@ appsettiongs.json
     "RequireHttpsMetadata": false
 
   },
-
+````
 获取节点例子
 
 C#代码
-
+````csharp
 using Rs.Config;
 
  string Authority = AppSettings.Get("ApiResource:Authority");
@@ -33,4 +35,7 @@ using Rs.Config;
 
 bool RqueireHttps=Convert.ToBoolean(RequireHttpsMetadata);
 
+````
 
+如果你使用.net core类库项目访问appsettiongs.json,你需要
+在项目appsettings.json文件上右键——属性——将“复制到输出目录”项的值改为“始终复制”
