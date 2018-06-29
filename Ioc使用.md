@@ -30,7 +30,7 @@ service.ff(); //ITest中的自定义方法ff()
 引用RsCode
 
 注册服务
-
+````csharp
 public IServiceProvider ConfigureServices(IServiceCollection services)
 
         { 
@@ -42,7 +42,7 @@ public IServiceProvider ConfigureServices(IServiceCollection services)
             return services.Build();`
 
         }
-
+````
 使用
 
 `ServiceHelper.GetService<IService>().ff();`
