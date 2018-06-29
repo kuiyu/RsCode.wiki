@@ -7,5 +7,5 @@ Class1 test;
 Class1Dto testDto;
 
 
-**test.MapTo<testDto>();**
+test.MapTo<testDto>();
 ````
