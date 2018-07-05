@@ -3,7 +3,7 @@
 这是基于.net core 进行快速开发的框架、以简单实用，快速高效著称
 
 安装
-PM> Install-Package RsCode -Version 1.0.3
+PM> Install-Package RsCode -Version 1.0.5
 
 基本功能如下：
 
