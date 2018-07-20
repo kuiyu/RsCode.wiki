@@ -1,7 +1,7 @@
 1.webapi项目引用RsCode.AspNetCore.dll后
 
 2.webapi项目Startup文件 ConfiguratureService()添加
-
+````csharp
 public void ConfigureServices(IServiceCollection services)
         {
           
@@ -14,7 +14,7 @@ public void ConfigureServices(IServiceCollection services)
             }).SetCompatibilityVersion(CompatibilityVersion.Version_2_1); 
         }
 
-
+````
 3. api的消息将统一返回如下格式 
 
 ```
