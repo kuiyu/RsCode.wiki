@@ -3,9 +3,13 @@
 定义一个类名为AutofacServiceHelper.cs,继承ServiceHelper
 
 定义自己的业务接口，可以继承以单独一个接口来选择生命周期
+
 ITransientDependency  瞬时（Transient）生命周期服务在它们每次请求时被创建。
+
 ISingletonDependency  单例（Singleton）生命周期服务在它们第一次被解析时创建，并且每个后续解析将使用相同的实例
+
 IScopedDependency  作用域（Scoped）生命周期服务在每个作用域内被创建一次
+
 如果不继承，生命周期为单例
 
 在Startup.cs中
