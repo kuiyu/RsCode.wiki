@@ -1,48 +1,23 @@
-开发中定义的接口，我们称其为业务服务
+抽象类ServiceHelper 默认使用autofac来实现注入，CreateServiceProvider()方法己自动完成接口与实现的注册
 
-在RsCode里使用Ioc,分二步：
+定义一个类名为AutofacServiceHelper.cs,继承ServiceHelper
 
-1.注册服务
+在Startup.cs中
+``csharp
+ public IServiceProvider ConfigureServices(IServiceCollection services)
+        {
+            services.AddMvc();
 
-2.使用服务
-
-实例：
-假设你了ITest接口，并且Test实现了接口ITest
-
-**场景一：控制台应用(.NET Core)中使用ServiceHelper**
-
-1.引用RsCode
-
-2.注册服务
-
-`ServiceHelper.Register<ITest,Test>();`
-
-`ServiceHelper.Build();`
-
-3.使用接口提供的服务
-
-var service=ServiceHelper.GetService<ITest>();
-
-service.ff(); //ITest中的自定义方法ff()
-
-**场景二：ASP.NET Core Web 应用程序中使用**
-
-引用RsCode
-
-注册服务
-````csharp
-public IServiceProvider ConfigureServices(IServiceCollection services)
-
-        { 
-
-            services.AddMvc();  
-
-            ServiceHelper.Register<ITest,Test>();
-
-            return services.Build();`
-
+            ServiceHelper service = new AutofacServiceHelper();          
+            return service.CreateServiceProvider(services); 
         }
-````
-使用
+``
+请求服务
+方式一：通过类构造函数请求类所需的类型
 
-`ServiceHelper.GetService<IService>().ff();`
+方式二：来自 HttpContext 的 ASP.NET Core 请求中可用的服务通过 HttpContext.RequestServices 集合公开。
+请求服务表示作为应用的一部分配置和请求的服务。 当对象指定依赖关系时，RequestServices（而不是 ApplicationServices）中的类型将满足这些要求。
+通常，应用不应直接使用这些属性。 相反，通过类构造函数请求类所需的类型，并允许框架注入依赖关系。 这样生成的类更易于测试。
+ 备注
+
+与访问 RequestServices 集合相比，以构造函数参数的形式请求依赖项是更优先的选择。
