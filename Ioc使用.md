@@ -3,7 +3,7 @@
 定义一个类名为AutofacServiceHelper.cs,继承ServiceHelper
 
 在Startup.cs中
-``csharp
+````csharp
  public IServiceProvider ConfigureServices(IServiceCollection services)
         {
             services.AddMvc();
@@ -11,7 +11,7 @@
             ServiceHelper service = new AutofacServiceHelper();          
             return service.CreateServiceProvider(services); 
         }
-``
+````
 请求服务
 方式一：通过类构造函数请求类所需的类型
 
