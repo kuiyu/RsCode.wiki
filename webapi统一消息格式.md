@@ -35,4 +35,4 @@ POST请求，服务端参数定义[FormBody]Class model
 
 客户端要保证 header中"Content-Type"："application/json;charset=utf-8"
 
-客户端的参数如果是json，要转成字符串发送到服务器，例var d=JSON.stringify(data); 
+客户端的参数如果是json，要转成字符串后发送到服务器，例var d=JSON.stringify(data); 
