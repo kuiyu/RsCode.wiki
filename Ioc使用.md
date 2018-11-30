@@ -1,8 +1,24 @@
-抽象类ServiceHelper 默认使用autofac来实现注入，CreateServiceProvider()方法己自动完成接口与实现的注册
+**一 自动注入**
 
-定义一个类名为AutofacServiceHelper.cs,继承ServiceHelper
+   默认提供了构造注入与属性注入两种方式
 
-定义自己的业务接口，可以继承以单独一个接口来选择生命周期
+在asp.net core项目中，可以根据程序集名称自动完成注入
+````csharp
+using Rs.DI;
+
+  public IServiceProvider ConfigureServices(IServiceCollection services)
+{
+
+     ...其它
+     services.AutoRegister("Service"); //Service为您的程序集名称，仅此一行即可
+
+     //也许你在使用autofac
+      ServiceHelper service = new AutofacServiceHelper();          
+      return service.CreateServiceProvider(services); 
+} 
+
+````
+你的业务接口需要继承，以下三个接口才有效  
 
 ITransientDependency  瞬时（Transient）生命周期服务在它们每次请求时被创建。
 
@@ -10,18 +26,43 @@ ISingletonDependency  单例（Singleton）生命周期服务在它们第一次�
 
 IScopedDependency  作用域（Scoped）生命周期服务在每个作用域内被创建一次
 
-如果不继承，生命周期为单例
 
-在Startup.cs中
+**二.构造注入与属性注入的实例**
+
+属性注入 [FromContainer]
 ````csharp
- public IServiceProvider ConfigureServices(IServiceCollection services)
+   public interface IFF : IScopedDependency
+    {  
+        int Add(int a, int b);
+    }
+    public class FF : IFF
+    {
+        [FromContainer]
+        public IAA aa { get; set; }//属性注入
+        public int Add(int a, int b)
         {
-            services.AddMvc();
-
-            ServiceHelper service = new AutofacServiceHelper();          
-            return service.CreateServiceProvider(services); 
+            int c = aa.Add(100);
+            return a + b+c;
         }
+    }
+
+
+    public interface IAA:IScopedDependency
+    {
+        int Add(int a);        
+    }
+
+    public class AA:IAA
+    {
+       public int Add(int a)
+        {
+            return a + 100;
+        }
+    }
 ````
+
+
+ 
 请求服务
 方式一：通过类构造函数请求类所需的类型
 
