@@ -29,7 +29,8 @@ IScopedDependency  作用域（Scoped）生命周期服务在每个作用域内�
 
 **二.构造注入与属性注入的实例**
 
-属性注入 [FromContainer]
+属性注入 [FromContainer],不能在Controller中使用
+
 ````csharp
    public interface IFF : IScopedDependency
     {  
