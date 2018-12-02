@@ -20,7 +20,7 @@ public interface ITestUnitOfWorkContext:IUnitOfWorkContext
  services.AddUnitOfWork<ITestUnitOfWorkContext>(); 
 ````
 
-4.在仓库层注入你的定义
+4.在仓库层注入你的定义的数据库上下文
 例 
 ````
 public class TestRepository
