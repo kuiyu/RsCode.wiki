@@ -1,7 +1,6 @@
-1.自定义你的上下文
-   定义接口,继承自IUnitOfWorkContext，并实现它
- 例：
-````
+1.自定义数据库上下文
+   定义接口,继承自**IUnitOfWorkContext**，并实现它, 例：
+``csharp
 public interface ITestUnitOfWorkContext:IUnitOfWorkContext
     {
       ///TODO:你的定义
@@ -15,12 +14,12 @@ public interface ITestUnitOfWorkContext:IUnitOfWorkContext
     }
 ````
 
-3.Startup.cs ConfigureServices()方法中定义
+2.Startup.cs ConfigureServices()方法中添加上下文
 ````csharp
  services.AddUnitOfWork<ITestUnitOfWorkContext>(); 
 ````
 
-4.在仓库层注入你的定义的数据库上下文
+3.在仓库层注入你的定义的数据库上下文
 例 
 ````
 public class TestRepository
