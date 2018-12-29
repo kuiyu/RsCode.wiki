@@ -16,9 +16,11 @@ appsettiongs.json
 ````
 
 三种读取方式：
+
 1.使用key读取
-Configuration["ApiResource:ApiName"]  //结果api1
-Configuration["ApiResource:RequireHttpsMetadata"]  //结果false
+
+`Configuration["ApiResource:ApiName"]  //结果api1`
+`Configuration["ApiResource:RequireHttpsMetadata"]  //结果false`
 
 2.读取方式：GetValue<T>
 需要安装Microsoft.Extensions.Configuration.Binder包
