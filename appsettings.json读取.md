@@ -1,5 +1,5 @@
-使用AppSettings.Get("父节点名称：子节点名称")来获取
-
+引用Microsoft.Extensions.Configuration
+ 
 例
 appsettiongs.json
 ````
@@ -14,6 +14,18 @@ appsettiongs.json
 
   },
 ````
+
+三种读取方式：
+1.使用key读取
+Configuration["ApiResource:ApiName"]  //结果api1
+Configuration["ApiResource:RequireHttpsMetadata"]  //结果false
+
+2.读取方式：GetValue<T>
+需要安装Microsoft.Extensions.Configuration.Binder包
+
+Configuration.GetValue<string>("ApiResource:ApiName")  //结果api1
+Configuration.GetValue<bool>("ApiResource:RequireHttpsMetadata")  //结果false
+
 获取节点例子
 
 C#代码
