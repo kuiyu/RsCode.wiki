@@ -15,7 +15,7 @@ appsettiongs.json
   },
 ````
 
-三种读取方式：
+读取方式：
 
 1.使用key读取
 
