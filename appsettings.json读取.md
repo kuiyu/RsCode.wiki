@@ -16,6 +16,9 @@ appsettiongs.json
 ````
 
 读取方式：
+可通过AppSettings.Get("父节点:子节点方式")
+ AppSettings.GetValue<T>("")
+
 
 1.使用key读取
 
@@ -52,4 +55,4 @@ IOptionsSnapshot支持配置文件变化自动重新加载配置。使用IOption
 
 
 如果你使用.net core类库项目访问appsettiongs.json,你需要
-在项目appsettings.json文件上右键——属性——将“复制到输出目录”项的值改为“始终复制”
+**在项目appsettings.json文件上右键——属性——将“复制到输出目录”项的值改为“始终复制”**
