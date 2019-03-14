@@ -11,10 +11,10 @@ using Rs.DI;
 
      ...其它
      services.AutoRegister("Service"); //Service为您的程序集名称，仅此一行即可
-
+     services.GetServiceProvider(); //获取ServiceProvider
      //也许你在使用autofac
-      ServiceHelper service = new AutofacServiceHelper();          
-      return service.CreateServiceProvider(services); 
+     // ServiceHelper service = new AutofacServiceHelper();          
+     // return service.CreateServiceProvider(services); 
 } 
 
 ````
