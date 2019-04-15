@@ -11,6 +11,8 @@ using Rs.DI;
 
      ...其它
      services.AutoRegister("Service"); //Service为您的程序集名称，仅此一行即可
+     //在控制器中使用属性注入
+     services.AddMvc().AddControllersAsServices();
      return services.GetServiceProvider(); //获取ServiceProvider
      //也许你在使用autofac
      // ServiceHelper service = new AutofacServiceHelper();          
