@@ -15,13 +15,18 @@ appsettiongs.json
   },
 ````
 
-读取方式：
-可通过
+RsCode提供的读取方式：
+
+ using Rs.Config;
 
 `AppSettings.Get("父节点:子节点")`
- `AppSettings.GetValue<T>("")`
 
-其它的读取方式如下：
+ `AppSettings.GetValue<bool>("节点名")`
+
+
+
+其它的读取方式：
+
 1.使用key读取
 
 `Configuration["ApiResource:ApiName"]  //结果api1`
