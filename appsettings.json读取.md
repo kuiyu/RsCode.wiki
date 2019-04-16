@@ -17,7 +17,8 @@ appsettiongs.json
 
 读取方式：
 可通过
-`AppSettings.Get("父节点:子节点方式")`
+
+`AppSettings.Get("父节点:子节点")`
  `AppSettings.GetValue<T>("")`
 
 其它的读取方式如下：
