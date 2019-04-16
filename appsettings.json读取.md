@@ -20,7 +20,7 @@ appsettiongs.json
 `AppSettings.Get("父节点:子节点方式")`
  `AppSettings.GetValue<T>("")`
 
-
+其它的读取方式如下：
 1.使用key读取
 
 `Configuration["ApiResource:ApiName"]  //结果api1`
