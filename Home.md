@@ -14,7 +14,7 @@ RsCode安装
 
 [AutoMapper 实现Dto类与实体类的双向自动转换](https://github.com/kuiyu/RsCode/wiki/Dto%E6%98%A0%E5%B0%84)
 
-[DbHelper 访问数据库](https://github.com/kuiyu/RsCode/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C%EF%BC%88%E4%B8%80%EF%BC%89)
+[访问数据库](https://github.com/kuiyu/RsCode/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C)
 
 [数据验证](https://github.com/kuiyu/RsCode/wiki/%E6%95%B0%E6%8D%AE%E6%A8%A1%E5%9E%8B%E9%AA%8C%E8%AF%81)
 
