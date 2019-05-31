@@ -15,3 +15,15 @@
 [ResultColumn] 标有结果列的属性可以映射到，但是这些属性不会包含在插入或更新中。注意：这些列需要在SQL中显式指定。它不会被包含在自动生成的SQL中。
 
 [ComputedColumn] “计算”列属性的属性与“结果”列属性的工作方式相同，但是它们将在SQL中自动选择。
+
+查询多个结果
+````
+using(var result=db.QueryMultiple(sql))
+{
+    var user=result.Read<User>();
+    var address=result.Read<Address>();
+}
+
+````
+1对多查询,多对一查询
+https://github.com/CollaboratingPlatypus/PetaPoco/wiki/Mapping-One-to-Many-and-Many-to-One-Relationships
