@@ -7,3 +7,5 @@
 
 Service,Repository结尾的类自动打开数据库
 
+
+数据库配置,可查看https://github.com/kuiyu/RsCode/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C
