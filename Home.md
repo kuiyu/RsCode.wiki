@@ -18,7 +18,7 @@ RsCode安装
 
 [数据验证](https://github.com/kuiyu/RsCode/wiki/%E6%95%B0%E6%8D%AE%E6%A8%A1%E5%9E%8B%E9%AA%8C%E8%AF%81)
 
-缓存
+[缓存](https://github.com/kuiyu/RsCode/wiki/%E7%BC%93%E5%AD%98)
 
 [appsettiong配置读取](https://github.com/kuiyu/RsCode/wiki/appsettings.json%E8%AF%BB%E5%8F%96)
 
@@ -50,7 +50,7 @@ App管理
 
 --APP升级
 
-缓存
+
 
 存储
 
