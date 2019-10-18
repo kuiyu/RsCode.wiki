@@ -4,7 +4,7 @@
 
 在asp.net core项目中，可以根据程序集名称自动完成注入
 
-.net core2.x时的配置
+1.1 .net core2.x时的配置
 ````csharp
 using Rs.DI;
 public IServiceProvider ConfigureServices(IServiceCollection services)
@@ -18,7 +18,7 @@ public IServiceProvider ConfigureServices(IServiceCollection services)
 } 
 ````
 
-.net core3.x时的配置
+1.2 .net core3.x时的配置
 ````csharp
 using Rs.DI;
 public void ConfigureServices(IServiceCollection services)
