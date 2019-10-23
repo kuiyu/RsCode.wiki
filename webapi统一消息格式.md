@@ -34,5 +34,23 @@ public void ConfigureServices(IServiceCollection services)
 POST请求，服务端参数定义[FormBody]Class model
 
 客户端要保证 header中"Content-Type"："application/json;charset=utf-8"
-
+```
+$.ajax({
+            url: '/api/password/change',
+                type: 'put',
+                data: JSON.stringify(data.field), //转字符，否则可能出现400
+                contentType: 'application/json',  //不写可能出现415
+                success: function(ret) {
+                    if (ret.success)
+                    {
+                        layer.msg(ret.msg, { icon: 1,time: 3000})
+                    }
+                    else
+                    {
+                        layer.msg(ret.msg, { icon: 2, time: 3000 });
+                    }
+                },
+                error: function(err) { }
+            });
+```
 客户端的参数如果是json，要转成字符串后发送到服务器，例var d=JSON.stringify(data); 
