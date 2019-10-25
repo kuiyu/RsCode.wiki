@@ -7,9 +7,9 @@
   services.AddSwaggerDocument(
        config => 
            {
-             config.Title = "RsCode webapi文档";
-             config.DocumentName = "RsCode";
+             config.Title = "RsCode webapi文档";             
              config.Description = "这是RsCode webapi文档";
+             config.DocumentName = "RsCode";
              config.Version = "1.0"; 
           }
         ) ;
