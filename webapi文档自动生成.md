@@ -1,6 +1,7 @@
 1.在Webapi项目引用RsCode.AspNetCore后
 
 2.Startup中启用NSwag中间件
+
 3.0
 ```
   services.AddSwaggerDocument(
