@@ -1,7 +1,26 @@
 1.在Webapi项目引用RsCode.AspNetCore后
 
 2.Startup中启用NSwag中间件
+3.0
+```
+  services.AddSwaggerDocument(
+       config => 
+           {
+             config.Title = "RsCode webapi文档";
+             config.DocumentName = "RsCode";
+             config.Description = "这是RsCode webapi文档";
+             config.Version = "1.0"; 
+          }
+        ) ;
 
+  //启用中间件
+  app.UseOpenApi();
+  app.UseSwaggerUi3();
+```
+
+
+2.0
+```
 public void Configure(IApplicationBuilder app, IHostingEnvironment env) {
 
     //启用中间件为生成的 Swagger 规范和 Swagger UI 提供服务
@@ -16,4 +35,5 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env) {
       
         app.UseMvc();
     }
+```
 3.访问 http://项目地址:/swagger
