@@ -56,9 +56,11 @@ IScopedDependency  作用域（Scoped）生命周期服务在每个作用域内�
 **二.构造注入与属性注入的实例**
 
 属性注入 [FromContainer],如果要在Controller中使用,需要Startup中配置AddControllersAsServices()
-``
-services.AddMvc().SetCompatibilityVersion(CompatibilityVersion.Version_2_2).AddControllersAsServices();
-``
+```
+services.AddMvc()
+.SetCompatibilityVersion(CompatibilityVersion.Version_2_2)
+.AddControllersAsServices();
+```
 
 ````csharp
    public interface IFF : IScopedDependency
@@ -93,12 +95,3 @@ services.AddMvc().SetCompatibilityVersion(CompatibilityVersion.Version_2_2).AddC
 
 
  
-请求服务
-方式一：通过类构造函数请求类所需的类型
-
-方式二：来自 HttpContext 的 ASP.NET Core 请求中可用的服务通过 HttpContext.RequestServices 集合公开。
-请求服务表示作为应用的一部分配置和请求的服务。 当对象指定依赖关系时，RequestServices（而不是 ApplicationServices）中的类型将满足这些要求。
-通常，应用不应直接使用这些属性。 相反，通过类构造函数请求类所需的类型，并允许框架注入依赖关系。 这样生成的类更易于测试。
- 备注
-
-与访问 RequestServices 集合相比，以构造函数参数的形式请求依赖项是更优先的选择。
