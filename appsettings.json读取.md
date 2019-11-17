@@ -15,45 +15,35 @@ appsettiongs.json
   },
 ````
 
-RsCode提供的读取方式：
-
- using Rs.Config;
-
-`AppSettings.Get("父节点:子节点")`
-
- `AppSettings.GetValue<bool>("节点名")`
-
-
-
-其它的读取方式：
+RsCode提供的读取方式： 
 
 1.读取json文件中的值
-`
+```
 AppSettings.Get(key);
 AppSettings.GetValue<T>(key);
-`
+```
 2.更改节点
  例 ：添加DataSource节点，值为“RsCodeDemo"
-`
+```
  dynamic obj = AppSettings.GetJObject("custom/custom.json");
  obj.DataSource = "RsCodeDemo";              
  AppSettings.Save(obj);
-`
+```
 
 
 例：更新DataSource节点，值为JObject
-`
+```
 dynamic obj=AppSettings.GetJObject("json文件路径");
 obj.DataSource=JObject.FromObject(new{xxx=value});
 AppSettings.Save(obj);
-`
+```
 
 删除值
-`
+```
 dynamic obj=AppSettings.GetJObject("json文件路径");
 obj.DataSource=null;
 AppSettings.Save(obj);
-`
+```
 
 
 
