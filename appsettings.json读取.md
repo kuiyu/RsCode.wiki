@@ -27,38 +27,33 @@ RsCode提供的读取方式：
 
 其它的读取方式：
 
-1.使用key读取
+1.读取json文件中的值
+`
+AppSettings.Get(key);
+AppSettings.GetValue<T>(key);
+`
+2.更改节点
+ 例 ：添加DataSource节点，值为“RsCodeDemo"
+`
+ dynamic obj = AppSettings.GetJObject("custom/custom.json");
+ obj.DataSource = "RsCodeDemo";              
+ AppSettings.Save(obj);
+`
 
-`Configuration["ApiResource:ApiName"]  //结果api1`
-`Configuration["ApiResource:RequireHttpsMetadata"]  //结果false`
 
-2.读取方式：GetValue<T>
+例：更新DataSource节点，值为JObject
+`
+dynamic obj=AppSettings.GetJObject("json文件路径");
+obj.DataSource=JObject.FromObject(new{xxx=value});
+AppSettings.Save(obj);
+`
 
-需要安装Microsoft.Extensions.Configuration.Binder包
-
-`Configuration.GetValue<string>("ApiResource:ApiName")  //结果api1`
-`Configuration.GetValue<bool>("ApiResource:RequireHttpsMetadata")  //结果false`
-
-`Configuration.GetValue<string>("ApiResource:ApiName","key不存在时的值")  //结果api1`
-`Configuration.GetValue<bool>("ApiResource:RequireHttpsMetadata","true")  //结果false`
-
-GetValue方法的泛型形式有两个重载，一个是GetValue("key")，另一个可以指定默认值，GetValue("key",defaultValue)。如果key的配置不存在，第一种的结果为default(T)，第二种的结果则为指定的默认值。
-
-3.使用Options
-
-这种方式需要安装Microsoft.Extensions.Options.ConfigurationExtensions包。
-
-调用AddOptions()添加使用Options需要的服务。
-
-services.AddOptions()
-
-**文件变化自动重新加载配置**
-
-IOptionsSnapshot支持配置文件变化自动重新加载配置。使用IOptionsSnapshot也很简单，AddJsonFile有个重载，指定reloadOnChange:true即可。
-`var builder = new ConfigurationBuilder()`
-    `.SetBasePath(Directory.GetCurrentDirectory())`
-    `.AddJsonFile("configs/appsettings.json", optional: false, reloadOnChange: true);`
-
+删除值
+`
+dynamic obj=AppSettings.GetJObject("json文件路径");
+obj.DataSource=null;
+AppSettings.Save(obj);
+`
 
 
 
