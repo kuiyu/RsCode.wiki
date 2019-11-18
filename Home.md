@@ -26,6 +26,9 @@ RsCode安装
 
 [自动生成webApi文档注释](https://github.com/kuiyu/RsCode/wiki/webapi%E6%96%87%E6%A1%A3%E8%87%AA%E5%8A%A8%E7%94%9F%E6%88%90)
 
+
+[安全](https://github.com/kuiyu/RsCode/wiki/%E5%AE%89%E5%85%A8)
+
 认证授权
 
 微信公众号微信小程序
