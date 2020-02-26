@@ -7,7 +7,7 @@
 例：
 
 1.Startup.cs中配置数据库
-···
+```
             string connStr = AppSettings.Get("ConnectionStrings:DefaultConnection");
             var config1 = DatabaseConfiguration.Build()
         .UsingConnectionString(connStr)
@@ -18,15 +18,15 @@
             m.InflectColumnName = (inflector, s) => inflector.Underscore(s);
         }); 
             services.AddDbConfig("DefaultConnection", config1);
-···
+```
 
 2.Startup.cs，ConfigureServices()中添加 UnitOfWork服务
- ···
+```
 services.AddUnitOfWork();  
-···
+```
 
 3.Program.cs，激活aspectcore
-···
+```
  public static IHostBuilder CreateHostBuilder(string[] args) =>
             Host.CreateDefaultBuilder(args)
                 .UseServiceContext() //激活aspectcore
@@ -35,7 +35,7 @@ services.AddUnitOfWork();
                     var host = AppSettings.Get("WebHost");
                     webBuilder.UseStartup<Startup>().UseUrls(host);
                 }) ;
-···
+```
 
 
 
