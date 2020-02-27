@@ -4,7 +4,7 @@
 
 RsCode安装
 
-`PM> Install-Package RsCode -Version 1.0.52`
+`PM> Install-Package RsCode -Version 1.1.0`
 
 基本功能如下：
 
