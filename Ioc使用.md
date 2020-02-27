@@ -19,6 +19,20 @@ public IServiceProvider ConfigureServices(IServiceCollection services)
 ````
 
 1.2 .net core3.x时的配置
+
+NuGet 引用 AspectCore.Extensions.Hosting
+
+Program.cs 中激活Aspectcore
+```
+public static IHostBuilder CreateHostBuilder(string[] args) =>
+            Host.CreateDefaultBuilder(args)
+                .UseServiceContext() //激活aspectcore
+                .ConfigureWebHostDefaults(webBuilder =>
+                {
+                    var host = AppSettings.Get("WebHost");
+                    webBuilder.UseStartup<Startup>().UseUrls(host);
+                }) ;
+```
 ````csharp
 using Rs.DI;
 public void ConfigureServices(IServiceCollection services)
@@ -28,22 +42,10 @@ public void ConfigureServices(IServiceCollection services)
      services.AutoRegister("Project.Service"); //Service为您的程序集名称，仅此一行即可
      //在控制器中使用属性注入
      services.AddMvc().AddControllersAsServices();
-     services.GetServiceProvider(); //获取ServiceProvider 
+     
 } 
 ````
-更改Program.cs中的方法CreateWebHostBuilder
-````csharp
-        public static IHostBuilder CreateWebHostBuilder(string[] args) =>
-           Host.CreateDefaultBuilder(args)
-           .ConfigureWebHostDefaults(webBuilder =>
-           {
-               webBuilder.UseStartup<Startup>();
-           })
-           .UseServiceProviderFactory(new AspectCoreServiceProviderFactory())
-       ;
-````
-
-
+  
 你的业务接口需要继承，以下三个接口才有效  
 
 ITransientDependency  瞬时（Transient）生命周期服务在它们每次请求时被创建。
@@ -55,11 +57,9 @@ IScopedDependency  作用域（Scoped）生命周期服务在每个作用域内�
 
 **二.构造注入与属性注入的实例**
 
-属性注入 [FromContainer],如果要在Controller中使用,需要Startup中配置AddControllersAsServices()
+属性注入 [FromServiceContext],如果要在Controller中使用,需要Startup中配置AddControllersAsServices()
 ```
-services.AddMvc()
-.SetCompatibilityVersion(CompatibilityVersion.Version_2_2)
-.AddControllersAsServices();
+services.AddMvc().AddControllersAsServices();
 ```
 
 ````csharp
@@ -69,8 +69,8 @@ services.AddMvc()
     }
     public class FF : IFF
     {
-        [FromContainer]
-        public IAA aa { get; set; }//属性注入
+        [FromServiceContext]
+        IAA aa { get; set; }//属性注入
         public int Add(int a, int b)
         {
             int c = aa.Add(100);
