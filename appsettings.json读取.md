@@ -47,5 +47,4 @@ AppSettings.Save(obj);
 
 
 
-如果你使用.net core类库项目访问appsettiongs.json,你需要
-**在项目appsettings.json文件上右键——属性——将“复制到输出目录”项的值改为“始终复制”**
+本机调试时，可以在项目appsettings.json文件上右键——属性——将“复制到输出目录”项的值改为“始终复制”**
