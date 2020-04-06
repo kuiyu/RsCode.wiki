@@ -1,10 +1,10 @@
  
-
-这是基于.net core 进行快速开发的框架、以简单实用，快速高效著称
+rscode 是在.net core上快速开发的代码库，以实战为基础，简单高效。
+.net core 版本要求3.1以上
 
 RsCode安装
 
-`PM> Install-Package RsCode -Version 1.1.0`
+`PM> Install-Package RsCode -Version 1.2.0`
 
 基本功能如下：
 
