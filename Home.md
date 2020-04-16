@@ -29,6 +29,8 @@ RsCode安装
 
 [安全](https://github.com/kuiyu/RsCode/wiki/%E5%AE%89%E5%85%A8)
 
+[插件管理](https://github.com/kuiyu/RsCode/wiki/%E6%8F%92%E4%BB%B6%E7%AE%A1%E7%90%86)
+
 认证授权
 
 微信公众号微信小程序
