@@ -8,8 +8,8 @@
 
 1.Startup.cs中配置数据库
 ```
-            string connStr = AppSettings.Get("ConnectionStrings:DefaultConnection");
-            var config1 = DatabaseConfiguration.Build()
+string connStr = AppSettings.Get("ConnectionStrings:DefaultConnection");
+var config1 = DatabaseConfiguration.Build()
         .UsingConnectionString(connStr)
         .UsingProvider<MySqlDatabaseProvider>()
         .UsingDefaultMapper<ConventionMapper>(m =>
@@ -17,7 +17,7 @@
             m.InflectTableName = (inflector, s) => inflector.Pluralise(inflector.Underscore(s));
             m.InflectColumnName = (inflector, s) => inflector.Underscore(s);
         }); 
-            services.AddDbConfig("DefaultConnection", config1);
+services.AddDbConfig("DefaultConnection", config1);
 ```
 
 2.Startup.cs，ConfigureServices()中添加 UnitOfWork服务
