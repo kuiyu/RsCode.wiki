@@ -37,7 +37,7 @@ services.AddUnitOfWork();
                 }) ;
 ```
 
-
+使用时，注入IApplicationDbContext，从IApplicationDbContext中获取当前数据库连接
 
  
 
