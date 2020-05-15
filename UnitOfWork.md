@@ -39,7 +39,7 @@ services.AddUnitOfWork();
 
 使用时，注入IApplicationDbContext，从IApplicationDbContext中获取当前数据库连接
 
- 使用[UnitOfWork]的方法定义 添加virtual 
+为方法添加[UnitOfWork]
 
 
 数据库配置,可查看https://github.com/kuiyu/RsCode/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C
