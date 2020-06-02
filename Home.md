@@ -39,7 +39,7 @@ RsCode安装
 
 第三方支付
 
-存储
+[存储](https://github.com/kuiyu/RsCode/wiki/%E5%AD%98%E5%82%A8)
 
 消息队列
 
