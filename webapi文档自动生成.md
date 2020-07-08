@@ -11,6 +11,15 @@
              config.Description = "这是RsCode webapi文档";
              config.DocumentName = "RsCode";
              config.Version = "1.0"; 
+
+             config.AddSecurity("JWT", Enumerable.Empty<string>(), new NSwag.OpenApiSecurityScheme
+           {
+              Type=NSwag.OpenApiSecuritySchemeType.ApiKey,
+              Name="Authorization",
+              In=NSwag.OpenApiSecurityApiKeyLocation.Header,
+              Description="Value: Bearer {Your JWT token}"
+           });
+           config.OperationProcessors.Add(new AspNetCoreOperationSecurityScopeProcessor("JWT"));
           }
         ) ;
 
