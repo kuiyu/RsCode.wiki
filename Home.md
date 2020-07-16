@@ -31,7 +31,7 @@ RsCode安装
 
 [插件管理](https://github.com/kuiyu/RsCode/wiki/%E6%8F%92%E4%BB%B6%E7%AE%A1%E7%90%86)
 
-认证授权
+[JWT认证与授权](https://github.com/kuiyu/RsCode/wiki/%E8%AE%A4%E8%AF%81%E4%B8%8E%E6%8E%88%E6%9D%83)
 
 微信公众号微信小程序
 
