@@ -1,4 +1,4 @@
-1.在Webapi项目引用RsCode.AspNetCore后
+1.在Webapi项目引用NSwag.AspNetCore
 
 2.Startup中启用NSwag中间件
 
