@@ -4,21 +4,7 @@
 
 在asp.net core项目中，可以根据程序集名称自动完成注入
 
-1.1 .net core2.x时的配置
-````csharp
-using Rs.DI;
-public IServiceProvider ConfigureServices(IServiceCollection services)
-{
-     ...其它
-     services.AddLog();
-     services.AutoRegister("Service"); //Service为您的程序集名称，仅此一行即可
-     //在控制器中使用属性注入
-     services.AddMvc().AddControllersAsServices();
-     return services.GetServiceProvider(); //获取ServiceProvider
-} 
-````
-
-1.2 .net core3.x时的配置
+1.1 .net core3.x时的配置
 
 NuGet 引用 AspectCore.Extensions.Hosting
 
@@ -45,6 +31,22 @@ public void ConfigureServices(IServiceCollection services)
      
 } 
 ````
+
+1.2 .net core2.x时的配置
+````csharp
+using Rs.DI;
+public IServiceProvider ConfigureServices(IServiceCollection services)
+{
+     ...其它
+     services.AddLog();
+     services.AutoRegister("Service"); //Service为您的程序集名称，仅此一行即可
+     //在控制器中使用属性注入
+     services.AddMvc().AddControllersAsServices();
+     return services.GetServiceProvider(); //获取ServiceProvider
+} 
+````
+
+
   
 你的业务接口需要继承，以下三个接口才有效  
 
