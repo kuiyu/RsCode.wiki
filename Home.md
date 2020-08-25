@@ -33,7 +33,7 @@ RsCode安装
 
 [JWT认证与授权](https://github.com/kuiyu/RsCode/wiki/%E8%AE%A4%E8%AF%81%E4%B8%8E%E6%8E%88%E6%9D%83)
 
-微信公众号微信小程序
+[微信公众号微信小程序](https://github.com/kuiyu/RsCode.WeChat)
 
 计划任务与后台任务
 
