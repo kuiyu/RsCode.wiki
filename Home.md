@@ -4,7 +4,7 @@ rscode 是在.net core上快速开发的代码库，以实战为基础，简单�
 
 RsCode安装
 
-`PM> Install-Package RsCode -Version 1.4.3`
+`PM> Install-Package RsCode -Version 1.4.4`
 
 基本功能如下：
 
