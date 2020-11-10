@@ -8,7 +8,7 @@ RsCode安装
 
 基本功能如下：
 
-[Ioc](/kuiyu/RsCode/wiki/Ioc%E4%BD%BF%E7%94%A8)
+[Ioc](https://github.com/kuiyu/RsCode/wiki/Ioc%E4%BD%BF%E7%94%A8)
 
 [日志](https://github.com/kuiyu/RsCode/wiki/%E8%AE%B0%E5%BD%95%E6%97%A5%E5%BF%97)
 
