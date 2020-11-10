@@ -22,7 +22,7 @@ RsCode安装
 
 [appsettiong配置读取](https://github.com/kuiyu/RsCode/wiki/appsettings.json%E8%AF%BB%E5%8F%96)
 
-[统一的webAPI返回消息](https://github.com/kuiyu/RsCode/wiki/webapi%E7%BB%9F%E4%B8%80%E6%B6%88%E6%81%AF%E6%A0%BC%E5%BC%8F)
+[webAPI统一格式消息](https://github.com/kuiyu/RsCode/wiki/%E7%BB%9F%E4%B8%80%E6%B6%88%E6%81%AF%E6%A0%BC%E5%BC%8F)
 
 [自动生成webApi文档注释](https://github.com/kuiyu/RsCode/wiki/webapi%E6%96%87%E6%A1%A3%E8%87%AA%E5%8A%A8%E7%94%9F%E6%88%90)
 
