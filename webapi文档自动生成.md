@@ -1,8 +1,10 @@
+三步完成webapi文档生成
+
 1.在Webapi项目引用NSwag.AspNetCore
 
 2.Startup中启用NSwag中间件
 
-3.0
+.netcore 3.0
 ```
   services.AddSwaggerDocument(
        config => 
@@ -29,7 +31,7 @@
 ```
 
 
-2.0
+.net core 2.0
 ```
 public void Configure(IApplicationBuilder app, IHostingEnvironment env) {
 
@@ -46,4 +48,4 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env) {
         app.UseMvc();
     }
 ```
-3.访问 http://项目地址:/swagger
+3.访问 http://项目地址/swagger
