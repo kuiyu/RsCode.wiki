@@ -27,3 +27,5 @@ using(var result=db.QueryMultiple(sql))
 ````
 1对多查询,多对一查询
 https://github.com/CollaboratingPlatypus/PetaPoco/wiki/Mapping-One-to-Many-and-Many-to-One-Relationships
+
+分页查询 带上order by 会更快
