@@ -17,11 +17,11 @@
 | 资源列举 |`qiniu.SendAsync<ListResponse>(new ListRequest(bucket))`| [七牛开发文档](https://developer.qiniu.com/kodo/1284/list)  |
 | 批量操作 |`qiniu.SendAsync<BatchResponse>(new BatchRequest(bucket,ops))`| [七牛开发文档](https://developer.qiniu.com/kodo/1250/batch)  |
 | 直传文件 |``| [七牛开发文档](https://developer.qiniu.com/kodo/1312/upload)  |
-| 初始化上传任务 |``| [七牛开发文档](https://developer.qiniu.com/kodo/6365/initialize-multipartupload)  |
-| 分块上传数据 |``| [七牛开发文档](https://developer.qiniu.com/kodo/6366/upload-part)  |
-| 完成文件上传 |``| [七牛开发文档](https://developer.qiniu.com/kodo/6368/complete-multipart-upload)  |
-| 终止上传 |``| [七牛开发文档](https://developer.qiniu.com/kodo/6367/abort-multipart-upload)  |
-| 列举已上传分片 |``| [七牛开发文档](https://developer.qiniu.com/kodo/6858/listparts)  |
+| 初始化上传任务 |`qiniu.SendAsync<UploadIdResponse>(new UploadIdRequest(bucket,objectName))`| [七牛开发文档](https://developer.qiniu.com/kodo/6365/initialize-multipartupload)  |
+| 分块上传数据 |`qiniu.SendAsync<UploadPartResponse>(new UploadPartRequest(bucket,objectName,uploadId,partNumber))`| [七牛开发文档](https://developer.qiniu.com/kodo/6366/upload-part)  |
+| 完成文件上传 |`qiniu.SendAsync<UploadCompleteResponse>(new UploadCompleteRequest(bucket,objectName,uploadId))`| [七牛开发文档](https://developer.qiniu.com/kodo/6368/complete-multipart-upload)  |
+| 终止上传 |`qiniu.SendAsync<UploadAbortResponse>(new UploadAbortRequest(bucket,objectName,uploadId))`| [七牛开发文档](https://developer.qiniu.com/kodo/6367/abort-multipart-upload)  |
+| 列举已上传分片 |`qiniu.SendAsync<UploadPartListResponse>(new UploadPartListRequest(bucket,objectName, uploadId,maxParts,partNumberMarker))`| [七牛开发文档](https://developer.qiniu.com/kodo/6858/listparts)  |
 
 
 **数据统计接口**
