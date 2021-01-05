@@ -8,7 +8,7 @@
 |  获取 Bucket 空间域名 |` qiniu.SendAsync<BucketDomainResponse>(new BucketDomainRequest("mybucket"))`| [七牛开发文档](https://developer.qiniu.com/kodo/3949/get-the-bucket-space-domain)  | 
 | 查看空间标签 |`qiniu.SendAsync<BucketTaggingResponse>(new BucketTaggingRequest("myBucketName"))`| [七牛开发文档](https://developer.qiniu.com/kodo/6315/get-bucket-tagging)  |
 | 修改文件状态 |`qiniu.SendAsync<ChStatusResponse>(new ChStatusRequest("myBucketName",key,status))`| [七牛开发文档](https://developer.qiniu.com/kodo/4173/modify-the-file-status)  |
-| 修改文件存储类型 |``| [七牛开发文档](#)  |
+| 修改文件存储类型 |`qiniu.SendAsync<ChTypeResponse>(new ChTypeRequest(bucket,key,status))`| [七牛开发文档](https://developer.qiniu.com/kodo/3710/chtype)  |
 | 资源元信息查询 |``| [七牛开发文档](#)  |
 | 资源元信息修改 |``| [七牛开发文档](#)  |
 | 资源移动／重命名 |``| [七牛开发文档](#)  |
