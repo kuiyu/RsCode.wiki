@@ -10,7 +10,7 @@
 | 修改文件状态 |`qiniu.SendAsync<ChStatusResponse>(new ChStatusRequest(bucket,key,status))`| [七牛开发文档](https://developer.qiniu.com/kodo/4173/modify-the-file-status)  |
 | 修改文件存储类型 |`qiniu.SendAsync<ChTypeResponse>(new ChTypeRequest(bucket,key,status))`| [七牛开发文档](https://developer.qiniu.com/kodo/3710/chtype)  |
 | 资源元信息查询 |`qiniu.SendAsync<StatResponse>(new StatRequest(bucket,key))`| [七牛开发文档](https://developer.qiniu.com/kodo/1308/stat)  |
-| 资源元信息修改 |``| [七牛开发文档](#)  |
+| 资源元信息修改 |`qiniu.SendAsync<ChgmResponse>(new ChgmRequest(bucket,key,mimeType,metaKey,metaValue,cond))`| [七牛开发文档](https://developer.qiniu.com/kodo/1252/chgm)  |
 | 资源移动／重命名 |``| [七牛开发文档](#)  |
 | 资源复制 |``| [七牛开发文档](#)  |
 | 资源删除 |``| [七牛开发文档](#)  |
