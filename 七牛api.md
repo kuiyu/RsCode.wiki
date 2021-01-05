@@ -7,7 +7,27 @@
 |  设置bucket访问权限 |` qiniu.SendAsync<BucketAuthResponse>(new BucketAuthRequest("bucket",0))`| [七牛开发文档](https://developer.qiniu.com/kodo/3946/set-bucket-private)  | 
 |  获取 Bucket 空间域名 |` qiniu.SendAsync<BucketDomainResponse>(new BucketDomainRequest("mybucket"))`| [七牛开发文档](https://developer.qiniu.com/kodo/3949/get-the-bucket-space-domain)  | 
 | 查看空间标签 |`qiniu.SendAsync<BucketTaggingResponse>(new BucketTaggingRequest("myBucketName"))`| [七牛开发文档](https://developer.qiniu.com/kodo/6315/get-bucket-tagging)  |
+| 修改文件状态 |``| [七牛开发文档](#)  |
+| 修改文件存储类型 |``| [七牛开发文档](#)  |
+| 资源元信息查询 |``| [七牛开发文档](#)  |
+| 资源元信息修改 |``| [七牛开发文档](#)  |
+| 资源移动／重命名 |``| [七牛开发文档](#)  |
+| 资源复制 |``| [七牛开发文档](#)  |
+| 资源删除 |``| [七牛开发文档](#)  |
+| 资源列举 |``| [七牛开发文档](#)  |
+| 批量操作 |``| [七牛开发文档](#)  |
+| 直传文件 |``| [七牛开发文档](#)  |
+| 初始化上传任务 |``| [七牛开发文档](https://developer.qiniu.com/kodo/6365/initialize-multipartupload)  |
+| 分块上传数据 |``| [七牛开发文档](https://developer.qiniu.com/kodo/6366/upload-part)  |
+| 完成文件上传 |``| [七牛开发文档](https://developer.qiniu.com/kodo/6368/complete-multipart-upload)  |
+| 终止上传 |``| [七牛开发文档](https://developer.qiniu.com/kodo/6367/abort-multipart-upload)  |
+| 列举已上传分片 |``| [七牛开发文档](https://developer.qiniu.com/kodo/6858/listparts)  |
 
 
+**数据统计接口**
+| 接口名称  | 请求/响应  |官方文档|
+| ------------ | ------------ | ------------ |
+| 获取标准存储的存储量统计 |``| [七牛开发文档](https://developer.qiniu.com/kodo/api/3908/statistic-space)  |
+| 获取标准存储的文件数量统计 |``| [七牛开发文档](https://developer.qiniu.com/kodo/3914/count)  |
 
 
