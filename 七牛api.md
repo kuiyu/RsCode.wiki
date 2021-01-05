@@ -15,8 +15,8 @@
 | 资源复制 |`qiniu.SendAsync<CopyResponse>(new CopyRequest(bucket,entryUriSrc,entryURIDest))`| [七牛开发文档](https://developer.qiniu.com/kodo/1254/copy)  |
 | 资源删除 |`qiniu.SendAsync<DeleteResponse>(new DeleteRequest(bucket,key))`| [七牛开发文档](https://developer.qiniu.com/kodo/1257/delete)  |
 | 资源列举 |`qiniu.SendAsync<ListResponse>(new ListRequest(bucket))`| [七牛开发文档](https://developer.qiniu.com/kodo/1284/list)  |
-| 批量操作 |`qiniu.SendAsync<BatchResponse>(new BatchRequest(bucket,ops))`| [七牛开发文档](#)  |
-| 直传文件 |``| [七牛开发文档](#)  |
+| 批量操作 |`qiniu.SendAsync<BatchResponse>(new BatchRequest(bucket,ops))`| [七牛开发文档](https://developer.qiniu.com/kodo/1250/batch)  |
+| 直传文件 |``| [七牛开发文档](https://developer.qiniu.com/kodo/1312/upload)  |
 | 初始化上传任务 |``| [七牛开发文档](https://developer.qiniu.com/kodo/6365/initialize-multipartupload)  |
 | 分块上传数据 |``| [七牛开发文档](https://developer.qiniu.com/kodo/6366/upload-part)  |
 | 完成文件上传 |``| [七牛开发文档](https://developer.qiniu.com/kodo/6368/complete-multipart-upload)  |
