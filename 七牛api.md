@@ -13,8 +13,8 @@
 | 资源元信息修改 |`qiniu.SendAsync<ChgmResponse>(new ChgmRequest(bucket,key,mimeType,metaKey,metaValue,cond))`| [七牛开发文档](https://developer.qiniu.com/kodo/1252/chgm)  |
 | 资源移动／重命名 |`qiniu.SendAsync<MoveResponse>(new MoveRequest(bucket,entryUriSrc,entryURIDest))`| [七牛开发文档](https://developer.qiniu.com/kodo/1288/move)  |
 | 资源复制 |`qiniu.SendAsync<CopyResponse>(new CopyRequest(bucket,entryUriSrc,entryURIDest))`| [七牛开发文档](https://developer.qiniu.com/kodo/1254/copy)  |
-| 资源删除 |``| [七牛开发文档](#)  |
-| 资源列举 |``| [七牛开发文档](#)  |
+| 资源删除 |`qiniu.SendAsync<DeleteResponse>(new DeleteRequest(bucket,key))`| [七牛开发文档](https://developer.qiniu.com/kodo/1257/delete)  |
+| 资源列举 |`qiniu.SendAsync<ListResponse>(new ListRequest(bucket))`| [七牛开发文档](https://developer.qiniu.com/kodo/1284/list)  |
 | 批量操作 |``| [七牛开发文档](#)  |
 | 直传文件 |``| [七牛开发文档](#)  |
 | 初始化上传任务 |``| [七牛开发文档](https://developer.qiniu.com/kodo/6365/initialize-multipartupload)  |
