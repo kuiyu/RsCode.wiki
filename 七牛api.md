@@ -30,4 +30,5 @@
 | 获取标准存储的存储量统计 |``| [七牛开发文档](https://developer.qiniu.com/kodo/api/3908/statistic-space)  |
 | 获取标准存储的文件数量统计 |``| [七牛开发文档](https://developer.qiniu.com/kodo/3914/count)  |
 
-
+获取上传token
+``qiniu.GetUploadToken($"{bucket}:{key}",DateTime.Now.AddMinutes(m)); ``
