@@ -37,7 +37,7 @@ RsCode安装
 
 计划任务与后台任务
 
-第三方支付
+[第三方支付](https://github.com/kuiyu/RsCode.Payment)
 
 [存储](https://github.com/kuiyu/RsCode/wiki/%E5%AD%98%E5%82%A8)
 
