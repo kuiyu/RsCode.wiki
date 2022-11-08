@@ -1,10 +1,10 @@
- 
-rscode 是在.net core上快速开发的代码库，以实战为基础，简单高效。
-.net core 版本要求3.1以上
+RsCode是一款开箱即用的.net工具库，助力.net开发。  
+.net core 版本要求3.1以上  
+[查看RsCode文档](https://rscode.cn) 
 
 RsCode安装
 
-`PM> Install-Package RsCode -Version 1.5.0`
+`PM> Install-Package RsCode -Version 1.6.0`
 
 基本功能如下：
 
